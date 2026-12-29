@@ -1,0 +1,7 @@
+# Replace with your own domain before deployment.
+example.com {
+  handle /webhook* { reverse_proxy 127.0.0.1:8080 }
+  handle /admin* { reverse_proxy 127.0.0.1:9090 }
+  handle /health { reverse_proxy 127.0.0.1:9090 }
+  handle { reverse_proxy 127.0.0.1:9090 }
+}
